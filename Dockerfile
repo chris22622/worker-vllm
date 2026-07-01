@@ -19,10 +19,10 @@ RUN --mount=type=cache,target=/root/.cache/uv \
     uv pip install --system -r /requirements.txt
 
 # Setup for Option 2: Building the Image with the Model included
-ARG MODEL_NAME=""
+ARG MODEL_NAME="Ewere/DeepSeek-R1-Distill-Llama-70B-abliterated-AWQ"
 ARG TOKENIZER_NAME=""
-ARG BASE_PATH="/runpod-volume"
-ARG QUANTIZATION=""
+ARG BASE_PATH="/models"
+ARG QUANTIZATION="awq"
 ARG MODEL_REVISION=""
 ARG TOKENIZER_REVISION=""
 ARG VLLM_NIGHTLY="false"
